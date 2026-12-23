@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "PitchBlack Recovery Project"
+title: "MysticFiles - Roms, Recoveries Etc"
 ---
 
 <!-- Hero Section -->
@@ -13,7 +13,7 @@ title: "PitchBlack Recovery Project"
   </h1>
   
   <p class="text-lg md:text-xl text-gray-400 max-w-2xl mb-10 font-light">
-    The Perfect Android Recovery for your device! PBRP provides the most advanced Open Source Android Recovery to troubleshoot your device on the GO!
+    The Perfect roms, recoveries and more for your device! MysticFiles provides the most advanced Open Source Android Projects to troubleshoot or upgrade your device!
   </p>
 
   <div class="flex flex-col sm:flex-row gap-4">
@@ -31,7 +31,7 @@ title: "PitchBlack Recovery Project"
   <div class="text-center mb-16">
     <h2 class="text-3xl font-display font-bold text-white mb-4 text-gradient">About PBRP</h2>
     <p class="text-gray-400 max-w-2xl mx-auto">
-      PitchBlack Recovery Project is an Open Source organization founded on 28th March 2018 by developers from different countries with an aim to provide the world's most advanced recovery with better customization's, themes and features.
+      MysticFiles is an Open Source organization founded on November 10th 2026 by developer EsaiJJ with an aim to provide the world intresting projects (e.g. iOS on a android or creating roms and recoveries for devices that we're left out in the development a long time ago).
     </p>
   </div>
 
