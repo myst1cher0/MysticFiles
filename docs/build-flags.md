@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "Build Flags - PitchBlack Recovery Project"
+title: "Android Recovery Build Flags - MysticFiles"
 permalink: /docs/build-flags/
 ---
 
@@ -8,8 +8,8 @@ permalink: /docs/build-flags/
   
   <div class="mb-10">
     <a href="{{ '/docs/' | relative_url }}" class="text-sm text-gray-500 hover:text-white mb-4 inline-block transition-colors"><i class="fas fa-arrow-left mr-2"></i> Back to Docs</a>
-    <h1 class="text-4xl font-display font-bold text-white mb-4 border-l-4 border-pbrp-purple pl-4">Build Flags</h1>
-    <p class="text-gray-400 text-lg">Custom flags to configure PBRP for your specific device tree in <code class="text-pbrp-red bg-white/10 px-2 py-0.5 rounded text-base">BoardConfig.mk</code>.</p>
+    <h1 class="text-4xl font-display font-bold text-white mb-4 border-l-4 border-pbrp-purple pl-4">Android Recovery Build Flags</h1>
+    <p class="text-gray-400 text-lg">Reference notes for recovery build options in a device tree's <code class="text-pbrp-red bg-white/10 px-2 py-0.5 rounded text-base">BoardConfig.mk</code>.</p>
   </div>
 
   <div class="space-y-6">
@@ -53,10 +53,10 @@ permalink: /docs/build-flags/
     <!-- Flag Item (Deprecated) -->
     <div class="bg-zinc-900/50 border border-white/5 rounded-xl p-6 opacity-75">
       <div class="flex justify-between items-start mb-4">
-        <h3 class="text-lg font-bold text-gray-400 line-through">PBRP GO Support</h3>
+        <h3 class="text-lg font-bold text-gray-400 line-through">Legacy low-memory mode</h3>
         <span class="px-2 py-1 rounded text-xs font-bold bg-red-500/20 text-red-400 border border-red-500/20">DEPRECATED</span>
       </div>
-      <p class="text-gray-500 mb-4">Was used for low-memory devices. Removed in PBRP 3.0.0+.</p>
+      <p class="text-gray-500 mb-4">This legacy option is no longer used in current builds.</p>
       <div class="bg-black/50 rounded-lg border border-white/5 p-4 font-mono text-sm text-gray-600 overflow-x-auto select-none">
         PB_GO := TRUE
       </div>

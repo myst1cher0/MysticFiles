@@ -7,7 +7,6 @@ title: "MysticFiles - My Projects"
 <section id="home" class="relative min-h-[70vh] flex flex-col items-center justify-center text-center px-4 overflow-hidden border-b border-white/5">
   <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-pbrp-purple/10 rounded-full blur-[100px] -z-10"></div>
   
-  <!-- Updated Title: 'PitchBlack' is now Gradient -->
   <h1 class="text-4xl md:text-6xl lg:text-7xl font-display font-black text-white mb-6 leading-tight">
     <span class="text-gradient">MysticFiles</span> - My Projects
   </h1>
@@ -18,10 +17,10 @@ title: "MysticFiles - My Projects"
 
   <div class="flex flex-col sm:flex-row gap-4">
     <a href="#devices" class="px-8 py-3 rounded-full bg-gradient-primary text-white font-bold shadow-lg hover:scale-105 transition-transform">
-      <i class="fas fa-download mr-2"></i>Download Now
+      <i class="fas fa-folder-open mr-2"></i>Explore Projects
     </a>
-    <a href="#donate" class="px-8 py-3 rounded-full bg-white/5 border border-white/10 text-white font-bold hover:bg-white/10 transition-colors">
-      <i class="fas fa-heart mr-2"></i>Donate
+    <a href="#about" class="px-8 py-3 rounded-full bg-white/5 border border-white/10 text-white font-bold hover:bg-white/10 transition-colors">
+      <i class="fas fa-user mr-2"></i>About MysticFiles
     </a>
   </div>
 </section>
@@ -157,123 +156,8 @@ title: "MysticFiles - My Projects"
   <div id="no-results" class="hidden text-center py-8 text-gray-500">No devices found.</div>
 </section>
 
-<!-- Community -->
-<section id="community" class="py-20 bg-zinc-900/50">
-  <div class="max-w-4xl mx-auto px-4 text-center">
-    <h2 class="text-3xl font-display font-bold text-white mb-10 text-gradient">PBRP Community</h2>
-    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-      <a href="https://t.me/pbrpcom" target="_blank" class="p-8 rounded-2xl bg-black border border-white/10 hover:border-blue-500/50 group transition-all">
-        <i class="fab fa-telegram text-5xl text-blue-500 mb-4 group-hover:scale-110 transition-transform"></i>
-        <h3 class="text-xl font-bold text-white mb-2">Telegram</h3>
-        <p class="text-gray-400">Join our active Telegram community for support and updates</p>
-      </a>
-      <a href="https://github.com/PitchBlackRecoveryProject" target="_blank" class="p-8 rounded-2xl bg-black border border-white/10 hover:border-gray-500/50 group transition-all">
-        <i class="fab fa-github text-5xl text-white mb-4 group-hover:scale-110 transition-transform"></i>
-        <h3 class="text-xl font-bold text-white mb-2">GitHub</h3>
-        <p class="text-gray-400">Contribute to development and report issues</p>
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- Donate -->
-<section id="donate" class="py-20 px-4">
-  <div class="max-w-3xl mx-auto text-center p-10 rounded-3xl bg-gradient-to-br from-zinc-900 to-black border border-white/10 shadow-2xl">
-    <h2 class="text-3xl font-display font-bold text-white mb-4">Support PBRP</h2>
-    <p class="text-xl text-pbrp-red font-bold mb-6">YOUR DONATION MATTERS A LOT TO US!</p>
-    <p class="text-gray-400 mb-8">We are a group of people giving our valuable time to this self-less service only for YOU. We need your Support to keep PBRP alive!</p>
-    
-    <div class="flex flex-col sm:flex-row justify-center gap-4">
-      <a href="https://www.patreon.com/pitchblackrecovery" target="_blank" class="px-6 py-3 rounded-full bg-[#f96854] text-white font-bold hover:bg-[#da5a48] transition-colors">
-        <i class="fab fa-patreon mr-2"></i> Patreon
-      </a>
-      <a href="https://opencollective.com/pitchblackrecovery" target="_blank" class="px-6 py-3 rounded-full bg-white/10 border border-white/20 text-white font-bold hover:bg-white/20 transition-colors">
-        <i class="fas fa-hand-holding-heart mr-2"></i> Open Collective
-      </a>
-    </div>
-  </div>
-</section>
-
-<!-- FAQ -->
-<section id="faq" class="py-20 bg-zinc-900/30">
-  <div class="max-w-3xl mx-auto px-4">
-    <h2 class="text-3xl text-center font-display font-bold text-white mb-10 text-gradient">PBRP FAQ</h2>
-    
-    <div class="space-y-4">
-      <!-- FAQ Item 1 -->
-      <div class="faq-item border border-white/10 rounded-xl bg-black overflow-hidden">
-        <button class="faq-question w-full text-left px-6 py-4 font-bold text-white flex justify-between items-center hover:bg-white/5 transition-colors" onclick="toggleFaq(this)">
-          What is PBRP?
-          <i class="fas fa-plus text-pbrp-red transition-transform duration-300"></i>
-        </button>
-        <div class="faq-answer hidden px-6 py-4 text-gray-400 border-t border-white/5 text-sm leading-relaxed">
-          PitchBlack Recovery Project is a feature-rich custom recovery, based on TWRP 3.7.1, designed to offer a unique black-themed interface and improved functionality. It provides tools for backup, restore, and system modification operations.
-        </div>
-      </div>
-
-      <!-- FAQ Item 2 -->
-      <div class="faq-item border border-white/10 rounded-xl bg-black overflow-hidden">
-        <button class="faq-question w-full text-left px-6 py-4 font-bold text-white flex justify-between items-center hover:bg-white/5 transition-colors" onclick="toggleFaq(this)">
-          How do I install PBRP?
-          <i class="fas fa-plus text-pbrp-red transition-transform duration-300"></i>
-        </button>
-        <div class="faq-answer hidden px-6 py-4 text-gray-400 border-t border-white/5 text-sm leading-relaxed">
-          Installation methods vary by device. Common methods include fastboot, Odin (Samsung devices), or SP Flash Tool (MediaTek devices). Always follow the device-specific installation guide available on your device's download page.
-        </div>
-      </div>
-
-      <!-- FAQ Item 3 -->
-      <div class="faq-item border border-white/10 rounded-xl bg-black overflow-hidden">
-        <button class="faq-question w-full text-left px-6 py-4 font-bold text-white flex justify-between items-center hover:bg-white/5 transition-colors" onclick="toggleFaq(this)">
-          Is PBRP safe?
-          <i class="fas fa-plus text-pbrp-red transition-transform duration-300"></i>
-        </button>
-        <div class="faq-answer hidden px-6 py-4 text-gray-400 border-t border-white/5 text-sm leading-relaxed">
-          Yes, PBRP is safe when used correctly. We recommend always creating a backup before making system modifications. Follow installation instructions carefully and verify your device is supported.
-        </div>
-      </div>
-
-      <!-- FAQ Item 4 -->
-      <div class="faq-item border border-white/10 rounded-xl bg-black overflow-hidden">
-        <button class="faq-question w-full text-left px-6 py-4 font-bold text-white flex justify-between items-center hover:bg-white/5 transition-colors" onclick="toggleFaq(this)">
-          What makes PBRP different from TWRP?
-          <i class="fas fa-plus text-pbrp-red transition-transform duration-300"></i>
-        </button>
-        <div class="faq-answer hidden px-6 py-4 text-gray-400 border-t border-white/5 text-sm leading-relaxed">
-          While based on TWRP 3.7.1, PBRP offers a distinctive dark theme, enhanced UI elements, and additional features. We focus on regular updates, device-specific optimizations, and user-friendly interface improvements.
-        </div>
-      </div>
-
-      <!-- FAQ Item 5 -->
-      <div class="faq-item border border-white/10 rounded-xl bg-black overflow-hidden">
-        <button class="faq-question w-full text-left px-6 py-4 font-bold text-white flex justify-between items-center hover:bg-white/5 transition-colors" onclick="toggleFaq(this)">
-          Can I contribute to PBRP?
-          <i class="fas fa-plus text-pbrp-red transition-transform duration-300"></i>
-        </button>
-        <div class="faq-answer hidden px-6 py-4 text-gray-400 border-t border-white/5 text-sm leading-relaxed">
-          Yes! You can contribute by maintaining devices, reporting bugs, or improving our code. Visit our GitHub repository to get started. We welcome contributions from developers around the world.
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- Scripts -->
 <script>
-  // FAQ Toggle Logic
-  function toggleFaq(btn) {
-    const answer = btn.nextElementSibling;
-    const icon = btn.querySelector('.fa-plus');
-    
-    if (answer.classList.contains('hidden')) {
-      answer.classList.remove('hidden');
-      icon.style.transform = 'rotate(45deg)';
-    } else {
-      answer.classList.add('hidden');
-      icon.style.transform = 'rotate(0deg)';
-    }
-  }
-
   // Device Toggle Logic
   function toggleOem(btn) {
     const list = btn.nextElementSibling;
