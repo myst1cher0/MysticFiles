@@ -5,6 +5,9 @@ collections:
   oem:
     output: true
     permalink: /devices/:path/
+  news:
+    output: true
+    permalink: /news/:name/
 
 url: "https://myst1cher0.github.io"
 baseurl: "/MysticFiles"
