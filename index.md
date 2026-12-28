@@ -23,7 +23,7 @@ title: "MysticFiles - My Projects"
     <p class="text-gray-400">Browse the different parts of the site.</p>
   </div>
 
-  <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+  <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5">
     <a href="{{ '/about/' | relative_url }}" class="group rounded-2xl bg-zinc-900 border border-white/10 p-6 hover:border-pbrp-red/50 transition-colors">
       <i class="fas fa-user text-2xl text-pbrp-red mb-4"></i>
       <h3 class="text-xl font-bold text-white mb-2 group-hover:text-pbrp-red transition-colors">About</h3>
@@ -36,6 +36,13 @@ title: "MysticFiles - My Projects"
       <h3 class="text-xl font-bold text-white mb-2 group-hover:text-pbrp-purple transition-colors">Devices</h3>
       <p class="text-gray-400 text-sm leading-relaxed">Find device-specific project pages and recovery information.</p>
       <span class="inline-block mt-5 text-sm text-gray-300">Browse devices <span aria-hidden="true">&rarr;</span></span>
+    </a>
+
+    <a href="{{ '/apps/' | relative_url }}" class="group rounded-2xl bg-zinc-900 border border-white/10 p-6 hover:border-pink-500/50 transition-colors">
+      <i class="fas fa-th-large text-2xl text-pink-400 mb-4"></i>
+      <h3 class="text-xl font-bold text-white mb-2 group-hover:text-pink-400 transition-colors">Apps</h3>
+      <p class="text-gray-400 text-sm leading-relaxed">A showcase of the apps I’ve made, with release information as it becomes available.</p>
+      <span class="inline-block mt-5 text-sm text-gray-300">Explore apps <span aria-hidden="true">&rarr;</span></span>
     </a>
 
     <a href="{{ '/guides/' | relative_url }}" class="group rounded-2xl bg-zinc-900 border border-white/10 p-6 hover:border-blue-500/50 transition-colors">

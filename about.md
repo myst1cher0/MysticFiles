@@ -35,7 +35,7 @@ permalink: /about/
 
     <h2>What you’ll find here</h2>
     <p>
-      MysticFiles brings together my Android and device-related projects, apps, experiments, and other work. The <a href="{{ '/devices/' | relative_url }}">Devices</a> section collects device-specific project pages. <a href="{{ '/guides/' | relative_url }}">Guides</a> contains practical documentation, and <a href="{{ '/news/' | relative_url }}">News</a> is where I share updates.
+      MysticFiles brings together my Android and device-related projects, apps, experiments, and other work. The <a href="{{ '/devices/' | relative_url }}">Devices</a> section collects device-specific project pages, and the <a href="{{ '/apps/' | relative_url }}">Apps</a> page showcases my Android apps. <a href="{{ '/guides/' | relative_url }}">Guides</a> contains practical documentation, and <a href="{{ '/news/' | relative_url }}">News</a> is where I share updates.
     </p>
 
     <h2>A personal project space</h2>
