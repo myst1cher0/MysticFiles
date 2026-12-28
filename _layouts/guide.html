@@ -1,0 +1,19 @@
+---
+layout: default
+---
+
+<article class="max-w-3xl mx-auto py-10">
+  <a href="{{ '/guides/' | relative_url }}" class="text-sm text-gray-400 hover:text-white transition-colors">&larr; All guides</a>
+  <header class="mt-8 mb-10">
+    {% if page.date %}
+      <p class="text-sm text-gray-500 font-mono mb-3">{{ page.date | date: "%B %-d, %Y" }}</p>
+    {% endif %}
+    <h1 class="text-4xl md:text-5xl font-display font-bold text-white mb-4">{{ page.title }}</h1>
+    {% if page.summary %}
+      <p class="text-lg text-gray-400">{{ page.summary }}</p>
+    {% endif %}
+  </header>
+  <div class="prose prose-invert max-w-none">
+    {{ content }}
+  </div>
+</article>

@@ -38,11 +38,17 @@ title: "MysticFiles - My Projects"
       <span class="inline-block mt-5 text-sm text-gray-300">Browse devices <span aria-hidden="true">&rarr;</span></span>
     </a>
 
-    <a href="{{ '/docs/' | relative_url }}" class="group rounded-2xl bg-zinc-900 border border-white/10 p-6 hover:border-blue-500/50 transition-colors">
+    <a href="{{ '/guides/' | relative_url }}" class="group rounded-2xl bg-zinc-900 border border-white/10 p-6 hover:border-blue-500/50 transition-colors">
       <i class="fas fa-book-open text-2xl text-blue-400 mb-4"></i>
       <h3 class="text-xl font-bold text-white mb-2 group-hover:text-blue-400 transition-colors">Guides</h3>
-      <p class="text-gray-400 text-sm leading-relaxed">Read practical guides and technical notes for the projects.</p>
-      <span class="inline-block mt-5 text-sm text-gray-300">Explore guides <span aria-hidden="true">&rarr;</span></span>
+      {% assign latest_guide = site.guides | where_exp: "guide", "guide.published != false" | sort: "date" | reverse | first %}
+      {% if latest_guide %}
+        <p class="text-gray-400 text-sm leading-relaxed">Latest: {{ latest_guide.title }}{% if latest_guide.summary %} — {{ latest_guide.summary }}{% endif %}</p>
+        <span class="inline-block mt-5 text-sm text-gray-300">Explore guides <span aria-hidden="true">&rarr;</span></span>
+      {% else %}
+        <p class="text-gray-400 text-sm leading-relaxed">Practical guides and technical notes for the projects will appear here.</p>
+        <span class="inline-block mt-5 text-sm text-gray-300">Browse guides <span aria-hidden="true">&rarr;</span></span>
+      {% endif %}
     </a>
 
     <a href="{{ '/news/' | relative_url }}" class="group rounded-2xl bg-zinc-900 border border-white/10 p-6 hover:border-green-500/50 transition-colors">

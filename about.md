@@ -7,29 +7,40 @@ permalink: /about/
 <article class="max-w-3xl mx-auto py-12 px-4">
   <header class="mb-12">
     <p class="text-sm uppercase tracking-[0.25em] text-pbrp-red mb-4">About</p>
-    <h1 class="text-4xl md:text-5xl font-display font-bold text-white mb-6">A place for the work I make</h1>
+    <h1 class="text-4xl md:text-5xl font-display font-bold text-white mb-6">About EsaiJJ</h1>
     <p class="text-xl text-gray-300 leading-relaxed">
-      MysticFiles is my personal project site—a place to share what I build, explore, and learn.
+      I’m EsaiJJ, a creator and builder sharing my projects, experiments, and ideas through MysticFiles.
     </p>
   </header>
 
+  <section class="flex flex-col sm:flex-row items-center sm:items-start gap-6 p-6 mb-12 rounded-2xl bg-zinc-900 border border-white/10">
+    <img src="https://github.com/EsaiJJ.png?size=256" alt="EsaiJJ’s GitHub profile picture" class="w-28 h-28 rounded-full object-cover border-2 border-white/10">
+    <div class="text-center sm:text-left">
+      <h2 class="text-2xl font-display font-bold text-white mb-2">EsaiJJ</h2>
+      <p class="text-gray-400 mb-4">Creator · Android ROMs, recoveries &amp; apps</p>
+      <a href="https://github.com/EsaiJJ" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 text-gray-300 hover:text-white transition-colors">
+        <i class="fab fa-github"></i> GitHub profile
+      </a>
+    </div>
+  </section>
+
   <div class="prose prose-invert max-w-none">
+    <h2>About me</h2>
+    <p>
+      I’m an Android ROM, recovery, and app builder. I enjoy taking an idea, learning what it takes to make it work, and turning it into something I can share. MysticFiles is my personal space to document that work and show more than just one kind of project.
+    </p>
+    <p>
+      Outside of building, I like playing football and games—especially Brawl Stars, Minecraft, and Fortnite.
+    </p>
+
     <h2>What you’ll find here</h2>
     <p>
-      My interests are broader than any one project or category. This site brings together my own work, including Android and device-related projects, along with other experiments, ideas, guides, and updates as I choose to publish them.
-    </p>
-    <p>
-      The <a href="{{ '/devices/' | relative_url }}">Devices</a> section collects device-specific pages. <a href="{{ '/docs/' | relative_url }}">Guides</a> holds practical documentation, while <a href="{{ '/news/' | relative_url }}">News</a> is where I post announcements and progress updates.
+      MysticFiles brings together my Android and device-related projects, apps, experiments, and other work. The <a href="{{ '/devices/' | relative_url }}">Devices</a> section collects device-specific project pages. <a href="{{ '/guides/' | relative_url }}">Guides</a> contains practical documentation, and <a href="{{ '/news/' | relative_url }}">News</a> is where I share updates.
     </p>
 
-    <h2>How I use MysticFiles</h2>
+    <h2>A personal project space</h2>
     <p>
-      I use this site as a central place to present my projects and keep useful information alongside them. Some pages may be technical or focused on a particular device; others may cover entirely different work. Each project page should explain what it is and point to relevant details.
-    </p>
-
-    <h2>Independent personal work</h2>
-    <p>
-      MysticFiles is my personal website, not an official site for any outside organization. Any third-party names or projects mentioned on a page belong to their respective owners; references are there to describe related work, not to imply affiliation.
+      This is my personal website, where I publish and maintain my own work. Project details and availability may change as I learn, build, and update things.
     </p>
   </div>
 
