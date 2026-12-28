@@ -12,7 +12,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   const codename = '{{ page.codename }}';
   
   try {
-    const response = await fetch(`/assets/json/builds-${codename}.json`);
+    const response = await fetch('{{ "/assets/json/builds-" | append: page.codename | append: ".json" | relative_url }}');
     if (!response.ok) throw new Error(`${response.status}`);
     
     const data = await response.json();

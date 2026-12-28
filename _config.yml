@@ -1,4 +1,4 @@
-title: PitchBlack Recovery Project
+title: MysticFiles
 theme: null
 
 collections:
@@ -6,12 +6,12 @@ collections:
     output: true
     permalink: /devices/:path/
 
-url: "https://PitchBlackRecoveryProject.github.io"
-baseurl: ""  # Leave empty for root, or set to "/repo-name" for GitHub Pages under username
+url: "https://myst1cher0.github.io"
+baseurl: "/MysticFiles"
 permalink: pretty  # Enables clean URLs like /about/ instead of /about.html
 
 # Optional: Add GitHub repo info for Jekyll SEO or metadata plugins
-repository: PitchBlackRecoveryProject/PitchBlackRecoveryProject.github.io
+repository: myst1cher0/MysticFiles
 
 # Plugins for GitHub Pages
 plugins:

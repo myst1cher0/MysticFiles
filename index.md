@@ -1,6 +1,6 @@
 ---
 layout: default
-title: "MysticFiles - Roms, Recoveries Etc"
+title: "MysticFiles - My Projects"
 ---
 
 <!-- Hero Section -->
@@ -9,11 +9,11 @@ title: "MysticFiles - Roms, Recoveries Etc"
   
   <!-- Updated Title: 'PitchBlack' is now Gradient -->
   <h1 class="text-4xl md:text-6xl lg:text-7xl font-display font-black text-white mb-6 leading-tight">
-    <span class="text-gradient">MysticFiles</span> - Roms, Recoveries Etc
+    <span class="text-gradient">MysticFiles</span> - My Projects
   </h1>
   
   <p class="text-lg md:text-xl text-gray-400 max-w-2xl mb-10 font-light">
-    The Perfect roms, recoveries and more for your device! MysticFiles provides the most advanced Open Source Android Projects to troubleshoot or upgrade your device!
+    This is where I share my projects and the things I make. Android ROMs and recoveries are one part of MysticFiles, not the whole site.
   </p>
 
   <div class="flex flex-col sm:flex-row gap-4">
@@ -29,43 +29,43 @@ title: "MysticFiles - Roms, Recoveries Etc"
 <!-- About Section -->
 <section id="about" class="py-20 px-4 max-w-7xl mx-auto">
   <div class="text-center mb-16">
-    <h2 class="text-3xl font-display font-bold text-white mb-4 text-gradient">About PBRP</h2>
+    <h2 class="text-3xl font-display font-bold text-white mb-4 text-gradient">About MysticFiles</h2>
     <p class="text-gray-400 max-w-2xl mx-auto">
-      MysticFiles is an Open Source organization founded on November 10th 2026 by developer EsaiJJ with an aim to provide the world intresting projects (e.g. iOS on a android or creating roms and recoveries for devices that we're left out in the development a long time ago).
+      MysticFiles is my website for sharing my own projects and work. I make more than recoveries, and this site is where I present the things I create.
     </p>
   </div>
 
   <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
     <!-- Feature Cards -->
     <div class="p-6 rounded-xl bg-zinc-900 border border-white/5 hover:border-pbrp-red/50 transition-colors">
-      <i class="fas fa-tools text-3xl text-pbrp-red mb-4"></i>
-      <h3 class="text-xl font-bold text-white mb-2">Advanced Toolbox</h3>
-      <p class="text-gray-400 text-sm">PBRP provides 10+ tools that come in handy when working with your device, including Magisk Manager integration.</p>
+      <i class="fas fa-lightbulb text-3xl text-pbrp-red mb-4"></i>
+      <h3 class="text-xl font-bold text-white mb-2">Personal Projects</h3>
+      <p class="text-gray-400 text-sm">A home for the projects and ideas I choose to share.</p>
     </div>
     <div class="p-6 rounded-xl bg-zinc-900 border border-white/5 hover:border-pbrp-purple/50 transition-colors">
       <i class="fas fa-mobile-alt text-3xl text-pbrp-purple mb-4"></i>
-      <h3 class="text-xl font-bold text-white mb-2">Wide Device Support</h3>
-      <p class="text-gray-400 text-sm">Supports a wide range of devices with Treble, ARB Support, Force Encryption and much more.</p>
+      <h3 class="text-xl font-bold text-white mb-2">Android Projects</h3>
+      <p class="text-gray-400 text-sm">ROMs, recoveries, and device-related work are one part of what I make.</p>
     </div>
     <div class="p-6 rounded-xl bg-zinc-900 border border-white/5 hover:border-blue-500/50 transition-colors">
       <i class="fas fa-paint-brush text-3xl text-blue-500 mb-4"></i>
-      <h3 class="text-xl font-bold text-white mb-2">Theme Support</h3>
-      <p class="text-gray-400 text-sm">Customize PBRP according to your needs using PBRP Theme Engine™.</p>
+      <h3 class="text-xl font-bold text-white mb-2">Other Work</h3>
+      <p class="text-gray-400 text-sm">I share more than recovery projects here; this site features my own work.</p>
     </div>
     <div class="p-6 rounded-xl bg-zinc-900 border border-white/5 hover:border-green-500/50 transition-colors">
       <i class="fas fa-layer-group text-3xl text-green-500 mb-4"></i>
-      <h3 class="text-xl font-bold text-white mb-2">Material Design UI</h3>
-      <p class="text-gray-400 text-sm">Best in class material design interface for the latest Android experience.</p>
+      <h3 class="text-xl font-bold text-white mb-2">Guides &amp; Notes</h3>
+      <p class="text-gray-400 text-sm">Find information and notes related to the projects featured here.</p>
     </div>
     <div class="p-6 rounded-xl bg-zinc-900 border border-white/5 hover:border-yellow-500/50 transition-colors">
       <i class="fas fa-sync text-3xl text-yellow-500 mb-4"></i>
-      <h3 class="text-xl font-bold text-white mb-2">Latest TWRP Base</h3>
-      <p class="text-gray-400 text-sm">Based on TWRP 3.7.1 with support for both modern and legacy devices.</p>
+      <h3 class="text-xl font-bold text-white mb-2">What's New</h3>
+      <p class="text-gray-400 text-sm">New projects and updates are presented here as I share them.</p>
     </div>
     <div class="p-6 rounded-xl bg-zinc-900 border border-white/5 hover:border-pink-500/50 transition-colors">
       <i class="fas fa-language text-3xl text-pink-500 mb-4"></i>
-      <h3 class="text-xl font-bold text-white mb-2">Multi-Language</h3>
-      <p class="text-gray-400 text-sm">Official support for 10+ languages that are updated and improved regularly!</p>
+      <h3 class="text-xl font-bold text-white mb-2">Shared on MysticFiles</h3>
+      <p class="text-gray-400 text-sm">This website is where I publish and present my own work.</p>
     </div>
   </div>
 </section>
@@ -73,7 +73,7 @@ title: "MysticFiles - Roms, Recoveries Etc"
 <!-- Requirements Section -->
 <section id="requirements" class="py-20 bg-zinc-900/50 border-y border-white/5">
   <div class="max-w-4xl mx-auto px-4">
-    <h2 class="text-3xl text-center font-display font-bold text-white mb-10 text-gradient">Installation Requirements</h2>
+    <h2 class="text-3xl text-center font-display font-bold text-white mb-10 text-gradient">Recovery Installation Requirements</h2>
     
     <div class="bg-black border border-white/10 rounded-xl p-8">
       <ul class="space-y-4">
@@ -111,7 +111,7 @@ title: "MysticFiles - Roms, Recoveries Etc"
 <!-- Devices Section -->
 <section id="devices" class="py-20 px-4 max-w-5xl mx-auto">
   <div class="text-center mb-12">
-    <h2 class="text-3xl font-display font-bold text-white mb-4 text-gradient">Supported Devices</h2>
+    <h2 class="text-3xl font-display font-bold text-white mb-4 text-gradient">Supported Recovery Devices</h2>
     
     <!-- Search -->
     <div class="relative max-w-xl mx-auto mt-8">
@@ -160,7 +160,7 @@ title: "MysticFiles - Roms, Recoveries Etc"
 <!-- Community -->
 <section id="community" class="py-20 bg-zinc-900/50">
   <div class="max-w-4xl mx-auto px-4 text-center">
-    <h2 class="text-3xl font-display font-bold text-white mb-10 text-gradient">Join Our Community</h2>
+    <h2 class="text-3xl font-display font-bold text-white mb-10 text-gradient">PBRP Community</h2>
     <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
       <a href="https://t.me/pbrpcom" target="_blank" class="p-8 rounded-2xl bg-black border border-white/10 hover:border-blue-500/50 group transition-all">
         <i class="fab fa-telegram text-5xl text-blue-500 mb-4 group-hover:scale-110 transition-transform"></i>
@@ -197,7 +197,7 @@ title: "MysticFiles - Roms, Recoveries Etc"
 <!-- FAQ -->
 <section id="faq" class="py-20 bg-zinc-900/30">
   <div class="max-w-3xl mx-auto px-4">
-    <h2 class="text-3xl text-center font-display font-bold text-white mb-10 text-gradient">FAQ</h2>
+    <h2 class="text-3xl text-center font-display font-bold text-white mb-10 text-gradient">PBRP FAQ</h2>
     
     <div class="space-y-4">
       <!-- FAQ Item 1 -->

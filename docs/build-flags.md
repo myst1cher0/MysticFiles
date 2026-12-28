@@ -7,7 +7,7 @@ permalink: /docs/build-flags/
 <div class="max-w-4xl mx-auto py-12 px-4">
   
   <div class="mb-10">
-    <a href="/docs/" class="text-sm text-gray-500 hover:text-white mb-4 inline-block transition-colors"><i class="fas fa-arrow-left mr-2"></i> Back to Docs</a>
+    <a href="{{ '/docs/' | relative_url }}" class="text-sm text-gray-500 hover:text-white mb-4 inline-block transition-colors"><i class="fas fa-arrow-left mr-2"></i> Back to Docs</a>
     <h1 class="text-4xl font-display font-bold text-white mb-4 border-l-4 border-pbrp-purple pl-4">Build Flags</h1>
     <p class="text-gray-400 text-lg">Custom flags to configure PBRP for your specific device tree in <code class="text-pbrp-red bg-white/10 px-2 py-0.5 rounded text-base">BoardConfig.mk</code>.</p>
   </div>

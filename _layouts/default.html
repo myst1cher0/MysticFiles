@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{{ page.title | default: site.title }}</title>
-  <link rel="icon" type="image/png" href="/assets/images/Gradient-Red-Logo-1.png">
+  <link rel="icon" type="image/png" href="{{ '/assets/images/Gradient-Red-Logo-1.png' | relative_url }}">
   
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -79,8 +79,8 @@
         
         <!-- Logo -->
         <a href="{{ '/' | relative_url }}" class="flex items-center gap-3 group">
-          <img class="h-10 w-10 transition-transform group-hover:scale-110" src="/assets/images/Gradient-Red-Logo-1.png" alt="PBRP">
-          <span class="font-display font-bold text-lg md:text-xl tracking-wider text-gradient">PitchBlack Recovery Project</span>
+          <img class="h-10 w-10 transition-transform group-hover:scale-110" src="{{ '/assets/images/Gradient-Red-Logo-1.png' | relative_url }}" alt="MysticFiles">
+          <span class="font-display font-bold text-lg md:text-xl tracking-wider text-gradient">MysticFiles</span>
         </a>
 
         <!-- Desktop Menu -->
@@ -89,9 +89,9 @@
             <a href="{{ '/' | relative_url }}#home" class="text-gray-300 hover:text-white transition-colors">Home</a>
             <a href="{{ '/' | relative_url }}#about" class="text-gray-300 hover:text-white transition-colors">About</a>
             <a href="{{ '/' | relative_url }}#devices" class="text-gray-300 hover:text-white transition-colors">Devices</a>
-            <a href="/docs/" class="text-gray-300 hover:text-white transition-colors">Docs</a>
-            <a href="{{ '/' | relative_url }}#donate" class="text-pbrp-red hover:text-white font-bold transition-colors">Donate</a>
-            <a href="{{ '/' | relative_url }}#faq" class="text-gray-300 hover:text-white transition-colors">FAQ</a>
+            <a href="{{ '/docs/' | relative_url }}" class="text-gray-300 hover:text-white transition-colors">Docs</a>
+            <a href="{{ '/' | relative_url }}#donate" class="text-pbrp-red hover:text-white font-bold transition-colors">PBRP Support</a>
+            <a href="{{ '/' | relative_url }}#faq" class="text-gray-300 hover:text-white transition-colors">PBRP FAQ</a>
           </div>
         </div>
 
@@ -109,8 +109,8 @@
       <div class="px-4 pt-2 pb-4 space-y-2">
         <a href="{{ '/' | relative_url }}" class="text-gray-300 hover:text-white block px-3 py-3 rounded-lg hover:bg-white/5 transition-colors">Home</a>
         <a href="{{ '/' | relative_url }}#devices" class="text-gray-300 hover:text-white block px-3 py-3 rounded-lg hover:bg-white/5 transition-colors">Devices</a>
-        <a href="/docs/" class="text-gray-300 hover:text-white block px-3 py-3 rounded-lg hover:bg-white/5 transition-colors">Docs</a>
-        <a href="{{ '/' | relative_url }}#donate" class="text-pbrp-red font-bold hover:text-white block px-3 py-3 rounded-lg hover:bg-white/5 transition-colors">Donate</a>
+        <a href="{{ '/docs/' | relative_url }}" class="text-gray-300 hover:text-white block px-3 py-3 rounded-lg hover:bg-white/5 transition-colors">Docs</a>
+        <a href="{{ '/' | relative_url }}#donate" class="text-pbrp-red font-bold hover:text-white block px-3 py-3 rounded-lg hover:bg-white/5 transition-colors">PBRP Support</a>
       </div>
     </div>
   </nav>
@@ -132,8 +132,8 @@
         </a>
       </div>
       <p class="text-center text-gray-500 text-sm">
-        &copy; 2018 - {{ site.time | date: '%Y' }} <span class="text-gray-300 font-bold">PitchBlack Recovery Project</span>.
-        <br>Maintained with <i class="fas fa-heart text-pbrp-red mx-1"></i> by the community.
+        &copy; {{ site.time | date: '%Y' }} <span class="text-gray-300 font-bold">MysticFiles</span>.
+        <br>My projects and work, shared here.
       </p>
     </div>
   </footer>
@@ -187,7 +187,7 @@
     (function() {
       const hash = window.location.hash;
       if (hash === '#downloads') {
-        window.location.replace(window.location.pathname + '#devices');
+        window.location.replace("{{ '/' | relative_url }}#devices");
         return;
       }
     })();
