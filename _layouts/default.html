@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{{ page.title | default: site.title }}</title>
-  <link rel="icon" type="image/png" href="{{ '/assets/images/Gradient-Red-Logo-1.png' | relative_url }}">
+  <link rel="icon" type="image/png" href="{{ '/assets/images/logo.png' | relative_url }}">
   
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -79,7 +79,7 @@
         
         <!-- Logo -->
         <a href="{{ '/' | relative_url }}" class="flex items-center gap-3 group">
-          <img class="h-10 w-10 transition-transform group-hover:scale-110" src="{{ '/assets/images/Gradient-Red-Logo-1.png' | relative_url }}" alt="MysticFiles">
+          <img class="h-10 w-10 object-contain transition-transform group-hover:scale-110" src="{{ '/assets/images/logo.png' | relative_url }}" alt="MysticFiles">
           <span class="font-display font-bold text-lg md:text-xl tracking-wider text-gradient">MysticFiles</span>
         </a>
 
