@@ -4,12 +4,20 @@ layout: default
 
 <article class="max-w-3xl mx-auto py-10">
   <a href="{{ '/apps/' | relative_url }}" class="text-sm text-gray-400 hover:text-white transition-colors">&larr; All apps</a>
+  {% assign app_status = page.status | default: "Coming soon" | strip | downcase %}
+  {% if app_status == "released" %}
+    {% assign status_classes = "bg-green-500/10 border-green-500/20 text-green-300" %}
+  {% elsif app_status == "unavailable" %}
+    {% assign status_classes = "bg-red-500/10 border-red-500/20 text-red-300" %}
+  {% else %}
+    {% assign status_classes = "bg-amber-400/10 border-amber-300/20 text-amber-200" %}
+  {% endif %}
   <header class="mt-8 mb-10">
     <div class="flex flex-wrap items-center gap-3 mb-4">
       {% if page.category %}
         <span class="text-xs uppercase tracking-[0.2em] text-pink-300">{{ page.category }}</span>
       {% endif %}
-      <span class="px-3 py-1 rounded-full text-xs font-semibold bg-amber-400/10 border border-amber-300/20 text-amber-200">{{ page.status | default: "Coming soon" }}</span>
+      <span class="px-3 py-1 rounded-full text-xs font-semibold {{ status_classes }}">{{ page.status | default: "Coming soon" }}</span>
     </div>
     <h1 class="text-4xl md:text-5xl font-display font-bold text-white mb-4">{{ page.title }}</h1>
     {% if page.summary %}
@@ -19,14 +27,40 @@ layout: default
   <div class="prose prose-invert max-w-none">
     {{ content }}
   </div>
+
+  <section class="mt-14">
+    <h2 class="text-2xl font-display font-bold text-white mb-6">Release notes</h2>
+    {% assign releases = page.releases | sort: "date" | reverse %}
+    {% if releases.size > 0 %}
+      <div class="space-y-4">
+        {% for release in releases %}
+          <article class="bg-zinc-900 border border-white/10 rounded-xl p-5 sm:p-6">
+            <div class="flex flex-wrap items-baseline justify-between gap-2 mb-4">
+              <h3 class="text-lg font-bold text-white">{{ release.version | default: "Update" }}</h3>
+              {% if release.date %}
+                <time datetime="{{ release.date | date: '%Y-%m-%d' }}" class="text-sm text-gray-500 font-mono">{{ release.date | date: "%B %-d, %Y" }}</time>
+              {% endif %}
+            </div>
+            {% if release.notes %}
+              <div class="prose prose-invert prose-sm max-w-none">{{ release.notes | markdownify }}</div>
+            {% endif %}
+          </article>
+        {% endfor %}
+      </div>
+    {% else %}
+      <p class="text-gray-500">No release notes yet.</p>
+    {% endif %}
+  </section>
+
   <div class="mt-10">
-    {% if page.download_url %}
+    {% if page.download_url and app_status == "released" %}
       <a href="{{ page.download_url }}" class="inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-pink-600 hover:bg-pink-500 text-white font-semibold transition-colors">
         <i class="fas fa-download" aria-hidden="true"></i> Download {{ page.title }}
       </a>
     {% else %}
       <button type="button" disabled class="inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-white/5 border border-white/10 text-gray-500 font-semibold cursor-not-allowed">
-        <i class="fas fa-download" aria-hidden="true"></i> Download coming soon
+        <i class="fas fa-download" aria-hidden="true"></i>
+        {% if app_status == "unavailable" %}Download unavailable{% elsif app_status == "released" %}Download link unavailable{% else %}Download coming soon{% endif %}
       </button>
     {% endif %}
   </div>
