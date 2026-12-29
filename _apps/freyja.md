@@ -3,7 +3,7 @@ layout: app
 title: "Freyja"
 category: "Samsung · USB utility"
 summary: "A utility designed to help use a USB-C-to-USB-C OTG connection with Samsung devices for firmware or custom recovery workflows."
-status: "Coming soon"
+status: "Released"
 icon: "fas fa-plug"
 ---
 
