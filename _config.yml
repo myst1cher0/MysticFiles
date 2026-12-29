@@ -11,6 +11,9 @@ collections:
   guides:
     output: true
     permalink: /guides/:name/
+  apps:
+    output: true
+    permalink: /apps/:name/
 
 url: "https://myst1cher0.github.io"
 baseurl: "/MysticFiles"

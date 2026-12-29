@@ -5,6 +5,7 @@ permalink: /guides/
 redirect_from:
   - /docs/
   - /docs/build-flags/
+  - /official/
 ---
 
 <div class="max-w-4xl mx-auto py-12 px-4">

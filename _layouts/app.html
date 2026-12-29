@@ -1,0 +1,33 @@
+---
+layout: default
+---
+
+<article class="max-w-3xl mx-auto py-10">
+  <a href="{{ '/apps/' | relative_url }}" class="text-sm text-gray-400 hover:text-white transition-colors">&larr; All apps</a>
+  <header class="mt-8 mb-10">
+    <div class="flex flex-wrap items-center gap-3 mb-4">
+      {% if page.category %}
+        <span class="text-xs uppercase tracking-[0.2em] text-pink-300">{{ page.category }}</span>
+      {% endif %}
+      <span class="px-3 py-1 rounded-full text-xs font-semibold bg-amber-400/10 border border-amber-300/20 text-amber-200">{{ page.status | default: "Coming soon" }}</span>
+    </div>
+    <h1 class="text-4xl md:text-5xl font-display font-bold text-white mb-4">{{ page.title }}</h1>
+    {% if page.summary %}
+      <p class="text-lg text-gray-400">{{ page.summary }}</p>
+    {% endif %}
+  </header>
+  <div class="prose prose-invert max-w-none">
+    {{ content }}
+  </div>
+  <div class="mt-10">
+    {% if page.download_url %}
+      <a href="{{ page.download_url }}" class="inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-pink-600 hover:bg-pink-500 text-white font-semibold transition-colors">
+        <i class="fas fa-download" aria-hidden="true"></i> Download {{ page.title }}
+      </a>
+    {% else %}
+      <button type="button" disabled class="inline-flex items-center gap-2 px-5 py-3 rounded-lg bg-white/5 border border-white/10 text-gray-500 font-semibold cursor-not-allowed">
+        <i class="fas fa-download" aria-hidden="true"></i> Download coming soon
+      </button>
+    {% endif %}
+  </div>
+</article>
