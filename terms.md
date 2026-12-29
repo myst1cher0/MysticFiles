@@ -11,7 +11,7 @@ permalink: /terms/
   <p>By visiting MysticFiles (“the Site”) or downloading anything hosted or linked here, you agree to these Terms. If you do not agree, stop using the Site and do not flash or install anything from it.</p>
 
   <h2>About the Site</h2>
-  <p>MysticFiles is a personal hub run by MysticHero for sharing Android apps, custom ROMs, custom recoveries, tools, and related guides. Builds may be experimental or unofficial, and content may be updated, moved, or removed at any time without notice.</p>
+  <p>MysticFiles is a personal hub run by EsaiJJ for sharing Android apps, custom ROMs, custom recoveries, tools, and related guides. Builds may be experimental or unofficial, and content may be updated, moved, or removed at any time without notice.</p>
 
   <h2>Use of the Site</h2>
   <p>You may browse the Site and download files for lawful, personal use. Do not misuse the Site, attempt to disrupt its hosting or operation, or re-upload builds claiming them as your own work without proper credit or in violation of their licenses.</p>
